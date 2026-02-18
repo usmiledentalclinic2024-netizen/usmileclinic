@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>U Smile Multispeciality Dental Clinic | Dentist in Barakar</title>
+<meta name="description" content="U Smile Multispeciality Dental Clinic in Barakar Station Road offers RCT, Dental Implants, Braces, Extraction, Composite Filling, Scaling & Polishing, Teeth Whitening. Call 9679013359.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {margin:0; font-family:'Poppins', sans-serif; background:#f4f9ff;}
+header {background:linear-gradient(90deg,#0077b6,#00b4d8); color:white; padding:40px 20px; text-align:center;}
+header h1 {margin:0; font-size:32px;}
+header p {margin:10px 0;}
+.button {background:white; color:#0077b6; padding:12px 25px; border-radius:30px; text-decoration:none; font-weight:bold;}
+nav {background:#023e8a; padding:12px; text-align:center;}
+nav a {color:white; margin:15px; text-decoration:none; font-weight:500;}
+section {padding:50px 20px; text-align:center;}
+.services {display:flex; flex-wrap:wrap; justify-content:center; gap:20px;}
+.service-box {background:white; width:280px; padding:25px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+.service-box h3 {color:#0077b6;}
+.contact-box {background:#e3f2fd; padding:30px; border-radius:15px; display:inline-block;}
+footer {background:#0077b6; color:white; padding:20px; text-align:center;}
+.whatsapp {position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px; border-radius:50%; text-decoration:none; font-size:20px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>U Smile Multispeciality Dental Clinic</h1>
+<p>Best Dentist in Barakar | Advanced & Painless Dental Care</p>
+<a href="tel:9679013359" class="button">Call Now: 9679013359</a>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Our Clinic</h2>
+<p>Located at Barakar Station Road, U Smile Multispeciality Dental Clinic provides advanced, painless and affordable dental treatments. We use modern equipment and follow strict sterilization protocols to ensure safe and comfortable treatment for every patient.</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+
+<div class="service-box">
+<h3>Root Canal Treatment (RCT)</h3>
+<p>Painless single-sitting RCT with modern technology.</p>
+</div>
+
+<div class="service-box">
+<h3>Tooth Extraction</h3>
+<p>Safe and gentle removal of damaged teeth.</p>
+</div>
+
+<div class="service-box">
+<h3>Composite Filling</h3>
+<p>Natural tooth-colored fillings for cavities.</p>
+</div>
+
+<div class="service-box">
+<h3>Scaling & Polishing</h3>
+<p>Professional cleaning for healthy gums and fresh breath.</p>
+</div>
+
+<div class="service-box">
+<h3>Braces Treatment</h3>
+<p>Correct misaligned teeth for a confident smile.</p>
+</div>
+
+<div class="service-box">
+<h3>Dental Implants</h3>
+<p>Permanent solution for missing teeth.</p>
+</div>
+
+<div class="service-box">
+<h3>Teeth Whitening</h3>
+<p>Brighten your smile with advanced whitening procedures.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact-box">
+<p><strong>Address:</strong> Barakar Station Road</p>
+<p><strong>Phone:</strong> 9679013359</p>
+<p><strong>Timings:</strong> 10:00 AM – 8:00 PM</p>
+<a href="https://www.google.com/maps" class="button">Find Us on Google Maps</a>
+</div>
+</section>
+
+<a href="https://wa.me/919679013359" class="whatsapp">💬</a>
+
+<footer>
+<p>© 2026 U Smile Multispeciality Dental Clinic | Barakar</p>
+</footer>
+
+</body>
+</html>
+
